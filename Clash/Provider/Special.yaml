@@ -63,6 +63,12 @@ payload:
   - DOMAIN-SUFFIX,msftconnecttest.com
   # - USER-AGENT,Microsoft%20Remote%20Desktop*
 
+  # > oix DNS
+  - DOMAIN,dot.dler.io
+  - DOMAIN,doh.dler.io
+  - IP-CIDR,131.143.181.54/32,no-resolve
+  - IP-CIDR6,2605:52c0:2:46f9:be24:11ff:fef1:d2f9/128,no-resolve
+
   # > Passkey
   - DOMAIN-SUFFIX,auth.com
 

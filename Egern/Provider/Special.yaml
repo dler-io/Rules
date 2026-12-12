@@ -117,6 +117,10 @@ domain_set:
   # > Google
   - safebrowsing.googleapis.com
 
+  # > oix DNS
+  - dot.dler.io
+  - doh.dler.io
+
   # > Steam
   - cm.steampowered.com
   - csgo.wmsj.cn
@@ -146,5 +150,12 @@ domain_set:
   - uplaypc-s-ubisoft.cdn.ubi.com
 
 ip_cidr_set:
+  # > oix DNS
+  - 131.143.181.54/32
+
   # > Tailscale
   - 100.64.0.0/10
+
+ip_cidr6_set:
+  # > oix DNS
+  - 2605:52c0:2:46f9:be24:11ff:fef1:d2f9/128
