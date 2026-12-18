@@ -4,8 +4,15 @@ no_resolve: true
 domain_suffix_set:
   # > Telegram
   - cdn-telegram.org
+  - comments.app
+  - contest.com
+  - contest.dev
+  - fragment.com
   - graph.org
   - legra.ph
+  - magic.org
+  - quiz.directory
+  - stel.com
   - t.me
   - tdesktop.com
   - telega.one
@@ -17,7 +24,10 @@ domain_suffix_set:
   - telegram.space
   - telesco.pe
   - tg.dev
+  - ton.org
+  - toncenter.com
   - tx.me
+  - usercontent.dev
 
 ip_cidr_set:
   # > Telegram
@@ -29,9 +39,11 @@ ip_cidr_set:
   - 91.108.16.0/21
   - 91.108.56.0/22
   - 95.161.64.0/20
+  - 109.239.140.0/24
   - 139.59.210.98/32
   - 149.154.160.0/20
   - 185.76.151.0/24
+  - 194.221.250.50/32
   - 196.55.216.167/32
 
 ip_cidr6_set:

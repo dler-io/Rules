@@ -12,6 +12,7 @@
   - RULE-SET,Reject IP,REJECT
 
   - RULE-SET,AI Suite,Proxy
+  - RULE-SET,Telegram,Proxy
   - RULE-SET,Apple China,DIRECT
   - RULE-SET,Domestic,Domestic
   - RULE-SET,Domestic IP,Domestic
@@ -75,6 +76,12 @@ rule-providers:
     interval: 86400
     url: 'https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/AI%20Suite.yaml'
     path: ./Rules/AI Suite
+  Telegram:
+    type: http
+    behavior: classical
+    url: 'https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Telegram.yaml'
+    path: ./Rules/Telegram
+    interval: 86400
   Apple China:
     type: http
     behavior: classical
