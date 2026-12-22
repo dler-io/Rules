@@ -1,8 +1,15 @@
 payload:
   # > Telegram
   - DOMAIN-SUFFIX,cdn-telegram.org
+  - DOMAIN-SUFFIX,comments.app
+  - DOMAIN-SUFFIX,contest.com
+  - DOMAIN-SUFFIX,contest.dev
+  - DOMAIN-SUFFIX,fragment.com
   - DOMAIN-SUFFIX,graph.org
   - DOMAIN-SUFFIX,legra.ph
+  - DOMAIN-SUFFIX,magic.org
+  - DOMAIN-SUFFIX,quiz.directory
+  - DOMAIN-SUFFIX,stel.com
   - DOMAIN-SUFFIX,t.me
   - DOMAIN-SUFFIX,tdesktop.com
   - DOMAIN-SUFFIX,telega.one
@@ -14,7 +21,10 @@ payload:
   - DOMAIN-SUFFIX,telegram.space
   - DOMAIN-SUFFIX,telesco.pe
   - DOMAIN-SUFFIX,tg.dev
+  - DOMAIN-SUFFIX,ton.org
+  - DOMAIN-SUFFIX,toncenter.com
   - DOMAIN-SUFFIX,tx.me
+  - DOMAIN-SUFFIX,usercontent.dev
   - IP-CIDR,5.28.195.1/32,no-resolve
   - IP-CIDR,5.28.195.2/32,no-resolve
   - IP-CIDR,91.105.192.0/23,no-resolve
@@ -23,9 +33,11 @@ payload:
   - IP-CIDR,91.108.16.0/21,no-resolve
   - IP-CIDR,91.108.56.0/22,no-resolve
   - IP-CIDR,95.161.64.0/20,no-resolve
+  - IP-CIDR,109.239.140.0/24,no-resolve
   - IP-CIDR,139.59.210.98/32,no-resolve
   - IP-CIDR,149.154.160.0/20,no-resolve
   - IP-CIDR,185.76.151.0/24,no-resolve
+  - IP-CIDR,194.221.250.50/32,no-resolve
   - IP-CIDR,196.55.216.167/32,no-resolve
   - IP-CIDR6,2001:67c:4e8::/48,no-resolve
   - IP-CIDR6,2001:b28:f23c::/48,no-resolve

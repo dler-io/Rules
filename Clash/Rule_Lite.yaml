@@ -1,3 +1,9 @@
+  # > oix DNS
+  - DOMAIN,dot.dler.io,DIRECT
+  - DOMAIN,doh.dler.io,DIRECT
+  - IP-CIDR,131.143.181.54/32,DIRECT,no-resolve
+  - IP-CIDR6,2605:52c0:2:46f9:be24:11ff:fef1:d2f9/128,DIRECT,no-resolve
+
   - RULE-SET,Reject,REJECT
   - RULE-SET,Reject Extra,REJECT
   - RULE-SET,Reject Non-IP,REJECT
@@ -6,6 +12,7 @@
   - RULE-SET,Reject IP,REJECT
 
   - RULE-SET,AI Suite,Proxy
+  - RULE-SET,Telegram,Proxy
   - RULE-SET,Apple China,DIRECT
   - RULE-SET,Domestic,Domestic
   - RULE-SET,Domestic IP,Domestic
@@ -69,6 +76,12 @@ rule-providers:
     interval: 86400
     url: 'https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/AI%20Suite.yaml'
     path: ./Rules/AI Suite
+  Telegram:
+    type: http
+    behavior: classical
+    url: 'https://fastly.jsdelivr.net/gh/dler-io/Rules@main/Clash/Provider/Telegram.yaml'
+    path: ./Rules/Telegram
+    interval: 86400
   Apple China:
     type: http
     behavior: classical
