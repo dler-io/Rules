@@ -7140,7 +7140,6 @@ payload:
   # > PCDN
   - DOMAIN-SUFFIX,abcdefgaijkl.com
   - DOMAIN-SUFFIX,abcdegghijkl.com
-  - DOMAIN-SUFFIX,ahdohpiechei.com
   - DOMAIN-SUFFIX,alphawebzzz.com
   - DOMAIN-SUFFIX,clipspacexyy.com
   - DOMAIN-SUFFIX,datapixelzzx.com
@@ -7154,16 +7153,10 @@ payload:
   - DOMAIN-SUFFIX,gncrr.live
   - DOMAIN-SUFFIX,ijklmnopqrst.com
   - DOMAIN-SUFFIX,kaiwaijaicai.com
-  - DOMAIN-SUFFIX,kodo.bilivideo.com
   - DOMAIN-SUFFIX,lmnopqrstuvw.com
-  - DOMAIN-SUFFIX,mcdn.bilivideo.cn
-  - DOMAIN-SUFFIX,mcdn.bilivideo.com
-  - DOMAIN-SUFFIX,mountaintoys.cn
   - DOMAIN-SUFFIX,netvisorhub.com
-  - DOMAIN-SUFFIX,nexusedgeio.com
   - DOMAIN-SUFFIX,opqrsduvwxyz.com
   - DOMAIN-SUFFIX,ourdvsss.com
-  - DOMAIN-SUFFIX,ppio.bilivideo.com
   - DOMAIN-SUFFIX,qrstuvwxyzab.com
   - DOMAIN-SUFFIX,quantazoomz.com
   - DOMAIN-SUFFIX,roongeimahwo.com
@@ -7171,7 +7164,6 @@ payload:
   - DOMAIN-SUFFIX,solseed.cn
   - DOMAIN-SUFFIX,solseedr.cn
   - DOMAIN-SUFFIX,stormfluxixx.com
-  - DOMAIN-SUFFIX,szbdyd.com
   - DOMAIN-SUFFIX,taishoopecei.com
   - DOMAIN-SUFFIX,techvortexz1.com
   - DOMAIN-SUFFIX,thefirstchain.com
