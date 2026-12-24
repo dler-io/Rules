@@ -218,6 +218,7 @@ payload:
   - DOMAIN-SUFFIX,kucoin.eu
   - DOMAIN-SUFFIX,liquid.com
   - DOMAIN-SUFFIX,moonpay.com
+  - DOMAIN-SUFFIX,nano.org
   - DOMAIN-SUFFIX,optimism.io
   - DOMAIN-SUFFIX,phemex.com
   - DOMAIN-SUFFIX,poloniex.com
