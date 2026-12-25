@@ -1,4 +1,5 @@
 # > Scholar
+DOMAIN-SUFFIX,aclanthology.org
 DOMAIN-SUFFIX,acm.org
 DOMAIN-SUFFIX,acs.org
 DOMAIN-SUFFIX,aip.org
@@ -10,6 +11,7 @@ DOMAIN-SUFFIX,ascelibrary.org
 DOMAIN-SUFFIX,asm.org
 DOMAIN-SUFFIX,asme.org
 DOMAIN-SUFFIX,astm.org
+DOMAIN-SUFFIX,biorxiv.org
 DOMAIN-SUFFIX,blackwell-synergy.com
 DOMAIN-SUFFIX,bmj.com
 DOMAIN-SUFFIX,cabdirect.org
@@ -18,15 +20,23 @@ DOMAIN-SUFFIX,cas.org
 DOMAIN-SUFFIX,cell.com
 DOMAIN-SUFFIX,clarivate.com
 # DOMAIN-SUFFIX,cnki.net
+DOMAIN-SUFFIX,core.ac.uk
 # DOMAIN-SUFFIX,cqvip.com
+DOMAIN-SUFFIX,crossref.org
 DOMAIN-SUFFIX,csiro.au
+DOMAIN-SUFFIX,ctan.org
 DOMAIN-SUFFIX,deepdyve.com
+DOMAIN-SUFFIX,doaj.org
+DOMAIN-SUFFIX,doi.org
 DOMAIN-SUFFIX,ebscohost.com
 DOMAIN-SUFFIX,els-cdn.com
 DOMAIN-SUFFIX,elsevier.com
 DOMAIN-SUFFIX,emerald.com
 DOMAIN-SUFFIX,endnote.com
 DOMAIN-SUFFIX,engineeringvillage.com
+DOMAIN-SUFFIX,europepmc.org
+DOMAIN-SUFFIX,figshare.com
+DOMAIN-SUFFIX,hal.science
 DOMAIN-SUFFIX,icevirtuallibrary.com
 DOMAIN-SUFFIX,ieee.org
 DOMAIN-SUFFIX,imf.org
@@ -36,6 +46,7 @@ DOMAIN-SUFFIX,jbc.org
 DOMAIN-SUFFIX,jhu.edu
 DOMAIN-SUFFIX,jstor.org
 DOMAIN-SUFFIX,karger.com
+DOMAIN-SUFFIX,latex-project.org
 DOMAIN-SUFFIX,libguides.com
 DOMAIN-SUFFIX,liebertpub.com
 DOMAIN-SUFFIX,madsrevolution.net
@@ -53,13 +64,19 @@ DOMAIN-SUFFIX,mathworks.in
 DOMAIN-SUFFIX,mathworks.nl
 DOMAIN-SUFFIX,mathworks.se
 DOMAIN-SUFFIX,mdpi.com
+DOMAIN-SUFFIX,medrxiv.org
 DOMAIN-SUFFIX,mpg.de
 DOMAIN-SUFFIX,myilibrary.com
 DOMAIN-SUFFIX,nature.com
 DOMAIN-SUFFIX,ncbi.nlm.nih.gov
+DOMAIN-SUFFIX,neurips.cc
 DOMAIN-SUFFIX,oecd-ilibrary.org
+DOMAIN-SUFFIX,openalex.org
+DOMAIN-SUFFIX,openreview.net
 DOMAIN-SUFFIX,osapublishing.org
+DOMAIN-SUFFIX,osf.io
 DOMAIN-SUFFIX,oup.com
+DOMAIN-SUFFIX,overleaf.com
 DOMAIN-SUFFIX,ovid.com
 DOMAIN-SUFFIX,oxfordartonline.com
 DOMAIN-SUFFIX,oxfordbibliographies.com
@@ -83,9 +100,13 @@ DOMAIN-SUFFIX,siam.org
 DOMAIN-SUFFIX,spiedigitallibrary.org
 DOMAIN-SUFFIX,springer.com
 DOMAIN-SUFFIX,springerlink.com
+DOMAIN-SUFFIX,ssrn.com
 DOMAIN-SUFFIX,tandfonline.com
+DOMAIN-SUFFIX,texdoc.org
+DOMAIN-SUFFIX,tug.org
 DOMAIN-SUFFIX,un.org
 DOMAIN-SUFFIX,uni-bielefeld.de
+DOMAIN-SUFFIX,unpaywall.org
 # DOMAIN-SUFFIX,wanfangdata.com
 DOMAIN-SUFFIX,webofknowledge.com
 DOMAIN-SUFFIX,westlaw.com
@@ -99,3 +120,4 @@ DOMAIN-SUFFIX,wolframcdn.com
 DOMAIN-SUFFIX,wolframcloud.com
 DOMAIN-SUFFIX,worldbank.org
 DOMAIN-SUFFIX,worldscientific.com
+DOMAIN-SUFFIX,zenodo.org

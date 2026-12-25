@@ -102,3 +102,25 @@ domain_suffix_set:
   - wolframcloud.com
   - worldbank.org
   - worldscientific.com
+  - aclanthology.org
+  - biorxiv.org
+  - core.ac.uk
+  - crossref.org
+  - ctan.org
+  - doaj.org
+  - doi.org
+  - europepmc.org
+  - figshare.com
+  - hal.science
+  - latex-project.org
+  - medrxiv.org
+  - neurips.cc
+  - openalex.org
+  - openreview.net
+  - osf.io
+  - overleaf.com
+  - ssrn.com
+  - texdoc.org
+  - tug.org
+  - unpaywall.org
+  - zenodo.org

@@ -100,3 +100,25 @@ payload:
   - DOMAIN-SUFFIX,wolframcloud.com
   - DOMAIN-SUFFIX,worldbank.org
   - DOMAIN-SUFFIX,worldscientific.com
+  - DOMAIN-SUFFIX,aclanthology.org
+  - DOMAIN-SUFFIX,biorxiv.org
+  - DOMAIN-SUFFIX,core.ac.uk
+  - DOMAIN-SUFFIX,crossref.org
+  - DOMAIN-SUFFIX,ctan.org
+  - DOMAIN-SUFFIX,doaj.org
+  - DOMAIN-SUFFIX,doi.org
+  - DOMAIN-SUFFIX,europepmc.org
+  - DOMAIN-SUFFIX,figshare.com
+  - DOMAIN-SUFFIX,hal.science
+  - DOMAIN-SUFFIX,latex-project.org
+  - DOMAIN-SUFFIX,medrxiv.org
+  - DOMAIN-SUFFIX,neurips.cc
+  - DOMAIN-SUFFIX,openalex.org
+  - DOMAIN-SUFFIX,openreview.net
+  - DOMAIN-SUFFIX,osf.io
+  - DOMAIN-SUFFIX,overleaf.com
+  - DOMAIN-SUFFIX,ssrn.com
+  - DOMAIN-SUFFIX,texdoc.org
+  - DOMAIN-SUFFIX,tug.org
+  - DOMAIN-SUFFIX,unpaywall.org
+  - DOMAIN-SUFFIX,zenodo.org
